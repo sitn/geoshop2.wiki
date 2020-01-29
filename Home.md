@@ -4,3 +4,41 @@
 
 # Mockups
 
+## Home
+[[https://sitn.ne.ch/web/geoshop/home.png]]
+
+### Details of home page
+[[https://sitn.ne.ch/web/geoshop/home_explained.png]]
+
+### Search products
+[[https://sitn.ne.ch/web/geoshop/home_search.png]]
+
+### Draw order perimeter
+[[https://sitn.ne.ch/web/geoshop/home_draw.png]]
+
+### Show product metadata
+[[https://sitn.ne.ch/web/geoshop/home_metadata.png]]
+
+### Cart
+[[https://sitn.ne.ch/web/geoshop/home_cart.png]]
+
+### Profile
+[[https://sitn.ne.ch/web/geoshop/home_profile.png]]
+
+### Help
+[[https://sitn.ne.ch/web/geoshop/home_help.png]]
+
+## Login / register page
+[[https://sitn.ne.ch/web/geoshop/login_register.png]]
+
+## Cart
+[[https://sitn.ne.ch/web/geoshop/cart_top.png]]
+[[https://sitn.ne.ch/web/geoshop/cart_bottom.png]]
+
+## Orders
+
+### Pending
+[[https://sitn.ne.ch/web/geoshop/orders_pending.png]]
+
+### Done
+[[https://sitn.ne.ch/web/geoshop/orders_done.png]]
