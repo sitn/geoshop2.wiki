@@ -1,8 +1,28 @@
+# Summary
+
+* [Database model](.#database-model)
+* [Use cases](.#use-cases)
+* [Mockups](.#mockups)
+
 # Database model
 
 [[https://github.com/sitn/geoshop2/blob/master/db/new_db_model.png]]
 
+# Use cases
+
 # Mockups
+
+## Diffusion
+
+[[https://sitn.ne.ch/web/geoshop/ProcessusDiffusion.png]]
+
+## Commande
+
+[[https://sitn.ne.ch/web/geoshop/ProcessusCommande.png]]
+
+## Devis
+
+[[https://sitn.ne.ch/web/geoshop/ProcessusDevis.png]]
 
 ## Home
 [[https://sitn.ne.ch/web/geoshop/home.png]]
