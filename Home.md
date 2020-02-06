@@ -1,8 +1,8 @@
 # Summary
 
-* [Database model](.#database-model)
-* [Use cases](.#use-cases)
-* [Mockups](.#mockups)
+* [Database model](#database-model)
+* [Use cases](#use-cases)
+* [Mockups](#mockups)
 
 # Database model
 
