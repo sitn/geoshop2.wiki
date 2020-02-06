@@ -10,8 +10,6 @@
 
 # Use cases
 
-# Mockups
-
 ## Diffusion
 
 [[https://sitn.ne.ch/web/geoshop/ProcessusDiffusion.png]]
@@ -23,6 +21,8 @@
 ## Devis
 
 [[https://sitn.ne.ch/web/geoshop/ProcessusDevis.png]]
+
+# Mockups
 
 ## Home
 [[https://sitn.ne.ch/web/geoshop/home.png]]
