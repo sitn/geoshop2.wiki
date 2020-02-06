@@ -10,6 +10,10 @@
 
 # Use cases
 
+## Inscription nouveau client
+
+[[https://sitn.ne.ch/web/geoshop/InscriptionClient.png]]
+
 ## Diffusion
 
 [[https://sitn.ne.ch/web/geoshop/ProcessusDiffusion.png]]
