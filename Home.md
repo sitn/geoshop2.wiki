@@ -24,7 +24,7 @@
 
 ## Devis
 
-[[https://sitn.ne.ch/web/geoshop/ProcessusDevis.png]]
+[[https://sitn.ne.ch/web/geoshop/Devis.png]]
 
 # Mockups
 
