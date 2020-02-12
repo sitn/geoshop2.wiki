@@ -1,7 +1,7 @@
-# Summary
+# Sommaire
 
 * [Database model](#database-model)
-* [Roles](#roles)
+* [Listes de valeurs](#listes-de-valeurs)
 * [Use cases](#use-cases)
 * [Mockups](#mockups)
 
@@ -9,11 +9,21 @@
 
 [[https://github.com/sitn/geoshop2/blob/master/db/new_db_model.png]]
 
-# Roles
+# Listes de valeurs
+
+## Roles
 
 * Admin
 * Gestionnaire : peut créer des métadonnées et valider des produits commandés
 * Client
+
+## Types de mandat
+
+* Fédéral
+* Cantonal
+* Communal
+* Privé
+* Utilisateur permanent (à éclaircir)
 
 # Use cases
 
