@@ -8,6 +8,12 @@
 
 [[https://github.com/sitn/geoshop2/blob/master/db/new_db_model.png]]
 
+# Roles
+
+* Admin
+* Gestionnaire : peut créer des métadonnées et valider des produits commandés
+* Client
+
 # Use cases
 
 ## Inscription nouveau client
