@@ -24,7 +24,7 @@ Organisation à discuter. CM ou secrétariat ?
 
 Le tiers peut ou pas être un client geoshop. Un utilisateur peut ajouter une tiers (identité) qui doit être validée.
 
-[[https://sitn.ne.ch/web/geoshop/ProcessusCommande2.png]]
+[[https://sitn.ne.ch/web/geoshop/ProcessusCommande.png]]
 
 ## Devis
 
