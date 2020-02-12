@@ -1,0 +1,20 @@
+# Django
+
+## Reset migrations and database
+
+```powershell
+python manage.py migrate --fake api zero
+```
+
+Delete migrations files except `__init__.py`
+
+```powershell
+python manage.py makemigrations
+```
+
+Delete and recreate database then:
+
+```sql
+CREATE EXTENSION postgis;
+CREATE schema geoshop authorization geoshop;
+```
