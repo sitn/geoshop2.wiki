@@ -12,6 +12,8 @@
 
 ## Inscription nouveau client
 
+Organisation à discuter. CM ou secrétariat ?
+
 [[https://sitn.ne.ch/web/geoshop/InscriptionClient.png]]
 
 ## Diffusion
