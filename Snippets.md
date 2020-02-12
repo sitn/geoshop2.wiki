@@ -6,13 +6,13 @@
 python manage.py migrate --fake api zero
 ```
 
-Delete migrations files except `__init__.py`
+Delete migrations files except `__init__.py`, then make migrations:
 
 ```powershell
 python manage.py makemigrations
 ```
 
-Delete and recreate database then:
+Delete and recreate database, then:
 
 ```sql
 CREATE EXTENSION postgis;
