@@ -1,6 +1,7 @@
 # Summary
 
 * [Database model](#database-model)
+* [Roles](#roles)
 * [Use cases](#use-cases)
 * [Mockups](#mockups)
 
