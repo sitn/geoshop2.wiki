@@ -13,4 +13,5 @@ Delete migrations files except `__init__.py`, then make migrations and migrate:
 del .\api\migrations\0*.py
 python manage.py makemigrations
 python manage.py migrate
+python manage.py createsuperuser --email admin@example.com --username admin
 ```
