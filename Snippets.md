@@ -15,3 +15,10 @@ python manage.py makemigrations
 python manage.py migrate
 python manage.py createsuperuser --email admin@example.com --username admin
 ```
+
+## Translations
+
+Make messages
+```
+django-admin makemessages -l fr
+```
