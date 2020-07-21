@@ -4,7 +4,7 @@
 
 ```powershell
 python manage.py migrate --fake api zero
-..\scripts\create_db.ps1
+..\scripts\0_create_db.ps1
 ```
 
 Delete migrations files except `__init__.py`, then make migrations and migrate:
