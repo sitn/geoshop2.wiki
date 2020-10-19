@@ -5,6 +5,10 @@
 * [Use cases](#use-cases)
 * [Mockups](#mockups)
 
+# Tests utilisateurs
+
+https://docs.google.com/spreadsheets/d/1HI6r8BH7X6hmxBGUEgWLmEd0j0c23dPddTMVS4Ewm2w/edit?usp=sharing
+
 # Database model
 
 [[https://github.com/sitn/geoshop2/blob/master/db/new_db_model.png]]
